@@ -8,6 +8,18 @@ out/
 # Build output
 dist/
 
+# Logs & debug files
+*.log
+*.txt
+npm-debug.log*
+
+# Office documents
+*.docx
+*.doc
+
+# Build output
+dist/
+
 # Environment files
 .env
 .env.local
