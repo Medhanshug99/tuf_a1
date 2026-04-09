@@ -22,44 +22,6 @@ A production-grade interactive wall calendar built with **Next.js 14**, **TypeSc
 | Date logic | date-fns v3 |
 | Persistence | Browser `localStorage` |
 
-## Getting Started
-
-```bash
-# Install dependencies
-npm install
-
-# Run development server
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## Project Structure
-
-```
-src/
-  app/
-    page.tsx              # Root page
-    layout.tsx            # App shell
-    globals.css           # CSS custom properties
-  components/
-    calendar/
-      CalendarWidget.tsx  # Root component
-      CalendarGrid.tsx    # Month grid renderer
-      DayCell.tsx         # Single day cell (pure, memoized)
-      HeroImage.tsx       # Hero image panel with fallback
-      MonthNav.tsx        # Prev/Next navigation
-      NotesPanel.tsx      # Notes textarea + counter
-      index.ts            # Barrel export
-  hooks/
-    useCalendar.ts        # All calendar state logic
-    usePersistentNotes.ts # localStorage adapter
-  utils/
-    calendarHelpers.ts    # Pure functions: buildDayGrid, getRangeKey
-    constants.ts          # MONTH_IMAGES, HOLIDAYS, MAX_NOTE_LENGTH
-  types/
-    calendar.types.ts     # DateRange, DayCellProps, etc.
-```
 
 ## Scripts
 
