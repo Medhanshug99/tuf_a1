@@ -1,7 +1,7 @@
 import React, { useMemo } from 'react';
 import { isSameDay, isSameMonth, isWithinInterval, isBefore, startOfDay } from 'date-fns';
 import { buildDayGrid } from '../../utils/calendarHelpers';
-import DayCell from './DayCell';
+import { DayCell } from './DayCell';
 import { DateRange } from '../../types/calendar.types';
 
 interface CalendarGridProps {

@@ -3,7 +3,7 @@ import { addMonths, subMonths, isBefore, startOfDay, isSameDay, startOfMonth } f
 import { DateRange } from '../types/calendar.types';
 
 export function useCalendar(initialDate: Date = new Date(), disablePastDates: boolean = true) {
-  const [currentMonth, setCurrentMonth] = useState(startOfDay(initialDate));
+  const [currentMonth, setCurrentMonth] = useState(startOfMonth(initialDate));
   const [selectedRange, setSelectedRange] = useState<DateRange>({ start: null, end: null });
   const [hoverDate, setHoverDate] = useState<Date | null>(null);
 

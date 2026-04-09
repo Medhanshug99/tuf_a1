@@ -3,7 +3,7 @@ import { DayCellProps } from '../../types/calendar.types';
 import { format } from 'date-fns';
 import { HOLIDAYS } from '../../utils/constants';
 
-const DayCell: React.FC<DayCellProps> = React.memo(({
+export const DayCell: React.FC<DayCellProps> = React.memo(({
   date,
   isToday,
   isStart,
@@ -83,4 +83,3 @@ const DayCell: React.FC<DayCellProps> = React.memo(({
 });
 
 DayCell.displayName = 'DayCell';
-export default DayCell;
